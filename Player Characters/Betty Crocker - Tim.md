@@ -13,10 +13,19 @@ She was dropped into the desert (bakery and all) by an ethereal being - "Russel 
 # Family
 * Omelet (son) - she says that she kicked him out, but really he ran away.
 # Session Notes
-* [[5-28]] - She really cherished cooking the "bean cake" with Pauline, it reminded her of Omlet
-* [[6-04]] - Deputy is sexiest, the bartender *might* be a homosexual - they must be in a relationship!
-* [[6-11]] - It's all a bit hazy. "My horse kill count is 2". "The blacksmith is impotent"
-* [[7-01]] - "Boars like walnuts and I know **EXACTLY** what boar pheromones smell like with sickening specificity."
-* [[7-16]] - Don Quixote's Bread!
-* [[7-23]] - Steve and Gayle are not cousins
-* [[8-06]] - Twiner has "never been sucked up by a man"
+* [[05-28]] - She really cherished cooking the "bean cake" with Pauline, it reminded her of Omlet
+* [[06-04]] - Deputy is sexiest, the bartender *might* be a homosexual - they must be in a relationship!
+* [[06-11]] - It's all a bit hazy. "My horse kill count is 2". "The blacksmith is impotent"
+* [[07-01]] - "Boars like walnuts and I know **EXACTLY** what boar pheromones smell like with sickening specificity."
+* [[07-16]] - Don Quixote's Bread!
+* [[07-23]] - Steve and Gayle are not cousins
+* [[08-06]] - Twiner has "never been sucked up by a man"
+* [[08-27]] - "I remember passing out..."
+* [[09-03]] - Remember to bring an offering to O4 for 'Tholemew
+* [[09-10]] - Ms. K might light to hang out socially sometime (while putting fingers together, "pweese?")
+* [[09-17]] - Betty is left handed
+* [[09-24]] - I remember being awake, then not awake, then awake again. Because not much happed to Betty. I didn't do anything heinous today.
+* [[10-08]] - I have a very important letter that I will not read... unless its convenient.
+* [[11-05]] - Got brain damage
+* [[11-12]] - Twinner is really weirdly obsessed with erections. 
+* [[11-19]] - Gotta go back for my pan later

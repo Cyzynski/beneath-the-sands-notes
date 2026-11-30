@@ -37,11 +37,20 @@ ___________
 
 The drop of a burnt log from the fire broke his train of thought. After taking a bit more time to warm up, he put it out and continued on his way. Once he was done, the Clapton Crew would never hurt anyone again, and he’d return home a hero. The man who took down the depraved bastards who had trampled over so many people and ravaged their town. He would end them, or die trying.**
 # Session Notes
-* [[5-28]] - He's getting used to everyone in the party... except for Lethel.
-* [[6-04]] - Thinking about why Twinner snuck out
-* [[6-11]] - Very skeptical at the efficiency of the new deputies.
-* [[6-18]] - Dislike that Helena was willing to leave people behind at the dig site to get the tablet
-* [[7-01]] - Hopes that Helena keeps her promise to "chill the fuck out" and make progress on the research.
-* [[7-16]] - "There are some very odd creatures out here. I've seen a lot of things out here, but not that."
-* [[7-23]] - Taken aback by the intricacies of the dungeon and thinking about the people that created it, where are they?
-* [[8-06]] - Beginning to notice how trigger happy Twinner is, I need to keep an eye on him
+* [[05-28]] - He's getting used to everyone in the party... except for Lethel.
+* [[06-04]] - Thinking about why Twinner snuck out
+* [[06-11]] - Very skeptical at the efficiency of the new deputies.
+* [[06-18]] - Dislike that Helena was willing to leave people behind at the dig site to get the tablet
+* [[07-01]] - Hopes that Helena keeps her promise to "chill the fuck out" and make progress on the research.
+* [[07-16]] - "There are some very odd creatures out here. I've seen a lot of things out here, but not that."
+* [[07-23]] - Taken aback by the intricacies of the dungeon and thinking about the people that created it, where are they?
+* [[08-06]] - Beginning to notice how trigger happy Twinner is, I need to keep an eye on him
+* [[08-27]] - Glad he had a first heartfelt-ish conversation with Twinner. It's unfamiliar, but feels good.
+* [[09-03]] - Its interesting seeing the state of the town now
+* [[09-10]] - Relieved in a strange way that he's finally found some clue about the Clapton Crew - he knows he's in the right place. He's worried he's not processing something and that's why Betty reacted so much worse to the amulet.
+* [[09-17]] - Not super focused - more concerned with getting the Clapton Crew
+* [[09-24]] - Admiring the mechanisms of the dungeons. "How do they move?" "magnets. How do they work?"
+* [[10-08]] - "I haven't been thinking about the crew with these folks, doin' things."
+* [[11-05]] - Impressed with how no nonsense the new sheriff is
+* [[11-12]] - Very glad Betty can cook and that he doesn't have to eat rations as often.
+* [[11-19]] - I'm excited to find out what these guys are on. (In the nicest way possible)

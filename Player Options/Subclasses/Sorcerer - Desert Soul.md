@@ -12,7 +12,7 @@ You ignore difficult terrain created by sand, and you can tolerate temperatures 
 
 You can cause the magical sandstorm within you to manifest as a nearby twister. When you cast a spell of 1st level or higher during your turn, you can use a bonus action to create this storm in a 5ft cube in a space you can see within 30ft of you. Any Medium or smaller creature in the area must succeed on a Strength saving throw against your spell save DC or be pushed up to 10 ft in a direction of your choice. The storm last until the start of your next turn.
 
-When you reach 6th level, a creatyre that fails this save also takes 1d8 bludgeoning or 1d8 fire damage (your choice). The damage increases when you reach certain levels in this class to 2d8 at 14th level and 3d8 at 18th level.
+When you reach 6th level, a creature that fails this save also takes 1d8 bludgeoning or 1d8 fire damage (your choice). The damage increases when you reach certain levels in this class to 2d8 at 14th level and 3d8 at 18th level.
 
 ### Level 6: Mirage
 

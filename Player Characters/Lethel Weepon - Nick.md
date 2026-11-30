@@ -5,9 +5,17 @@ I came on this trip with Grubbinski under orders from Vicious to go to the deser
 # Long Term Goal
 To decide he doesn’t want to keep following orders and take down Vicious or at least defect from the Assassin’s Organization.
 # Session Notes
-* [[6-11]] - The sniper is quite effective at range. Wants to investigate the crank gun further.
-* [[6-18]] - Helena must have valuable information since she was at both sites
-* [[7-01]] - The group seems very trusting of Helena, I'm not. But I'm curious what her results are. She seems to value the tablet over anyone's lives - including her own.
-* [[7-16]] - Hand cannon seems neat
-* [[7-23]] - The [[Battle Furnace]] is real neat!
-* [[8-06]] - Very interested in those dragons/how they work/how to create them
+* [[06-11]] - The sniper is quite effective at range. Wants to investigate the crank gun further.
+* [[06-18]] - Helena must have valuable information since she was at both sites
+* [[07-01]] - The group seems very trusting of Helena, I'm not. But I'm curious what her results are. She seems to value the tablet over anyone's lives - including her own.
+* [[07-16]] - Hand cannon seems neat
+* [[07-23]] - The [[Battle Furnace]] is real neat!
+* [[08-06]] - Very interested in those dragons/how they work/how to create them
+* [[08-27]] - Felt nice having a very brief, zone of truth enforced, heartfelt moment.
+* [[09-03]] - Very interested in "Lockwood's Flints" and how he can improve my weapons
+* [[09-10]] - The Battle Furnace feels good. Making a mental note that I convinced Betty and Ms. K that the gods healed Betty.
+* [[09-17]] - Interested in his new horse, "and about the relationship between a person and his pet" (not in a weird way)
+* [[09-24]] - Surprised at how strong the foe was. Disappointed I couldn't win. Not used to that.
+* [[10-08]] - Extremely interested that Dr. Doppler appears to be making cutting-edge firearms.
+* [[11-05]] - Strength in numbers
+* [[11-19]] - The group's willingness & talk of torture is really making Lethel feel at home. They're really growing on him.
