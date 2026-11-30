@@ -20,7 +20,7 @@ tags:
 **Languages** -
 **CR** 1/2 (PB +2) #CR/half *(Adapted from the 1/4 Goblin and then souped up)*
 ## Abilities
-***Bloodied - Damaged Grounding.*** While bloodied, the arc walker's lightning damage immunity turns into a resistance. Additionally, when a creature ends its turn within 5 feet of the golem, it takes 2 (1d4) lightning damage. Attacks made by the golem deal an additional 2 (1d4) lightning damage while it is bloodied.
+***Bloodied - Damaged Grounding.*** While bloodied, the golem's lightning damage immunity turns into a resistance. Additionally, when a creature ends its turn within 5 feet of the golem, it takes 2 (1d4) lightning damage. Attacks made by the golem deal an additional 2 (1d4) lightning damage while it is bloodied.
 ## Actions
 **_Spark_**. _Melee or Ranged Attack Roll_: +4, reach 5 ft. or range 20/60 ft. _Hit_: 5 (1d6 + 2) Lightning damage. This attack deals an additional 2 (1d4) lightning damage while the golem is bloodied.
 ## Bonus Actions

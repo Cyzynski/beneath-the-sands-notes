@@ -5,13 +5,6 @@ tags:
 *Large #Undead, Lawful Evil
 
 ---
-*DESCRIPTION HERE*
-* Make 'em fast - something time related
-* Hurt self to manipulate time - maybe each round, it goes one person sooner in initiative?
-* Legendary Action?
-* Heal on damage? Because blood?
-
----
 **AC** 15
 **HP** 110 (17d8+34)
 **Initiative** +5 (15)
@@ -21,7 +14,6 @@ tags:
 | --- | --- | ---- | --- | --- | ---- | --- | --- | ---- |
 | STR | +5  | +8   | DEX | +2  | +2   | CON | +2  | +5   |
 | INT | +1  | +1   | WIS | +4  | +4   | CHA | +0  | +0   |
-
 **Immunities** Necrotic, Poison, poisoned, exhaustion, charmed
 **Senses** Darkvision 60ft, passive Perception 14
 **Languages** Zmokan.

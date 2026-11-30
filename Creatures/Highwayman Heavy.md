@@ -5,7 +5,6 @@ tags:
 *Medium #Humanoid, Lawful Evil*
 
 ---
-![[HighwaymanHeavy.png]]
 
 **AC** 15
 **HP** 52 (8d8+16)
@@ -20,9 +19,8 @@ tags:
 **Senses** Passive Perception 10
 **Languages** Common, Thieves' Cant
 **CR** 2 (PB +2) #CR/2 
-
 ## Actions
-**_Multiattack_**. The Highwayman makes two Dagger or Volley Gun attacks in any combination.
+**_Multiattack_**. The Highwayman makes two Dagger, Volley Gun, or Salvo attacks in any combination.
 
 **_Dagger_**. _Melee or Ranged Attack Roll_: +4, reach 5 ft. or range 20/60 ft. _Hit_: 4 (1d4 + 2) Piercing damage.
 
